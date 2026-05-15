@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ortopedik Matras — Bel og'rig'iga yechim</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;color:#1a1a1a;background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{max-width:100%}
+
+/* URGENCY BAR */
+.top-bar{background:#fff0f0;border-bottom:1px solid #fcd0d0;padding:10px 20px;text-align:center;font-size:13px;color:#a32d2d;font-weight:500}
+.top-bar i{margin-right:6px}
+
+/* NAV */
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 40px;border-bottom:1px solid #eee;position:sticky;top:0;background:#fff;z-index:100}
+.logo{font-size:18px;font-weight:600;color:#185FA5}
+.nav-cta{background:#185FA5;color:#fff;padding:8px 20px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer;border:none}
+.nav-cta:hover{background:#0C447C}
+
+/* HERO */
+.hero{max-width:860px;margin:0 auto;padding:60px 24px 40px;text-align:center}
+.live-badge{display:inline-flex;align-items:center;gap:8px;background:#f0f7ff;border:1px solid #c2daf7;border-radius:20px;padding:6px 16px;font-size:13px;color:#185FA5;margin-bottom:20px;font-weight:500}
+.pulse{width:8px;height:8px;border-radius:50%;background:#1D9E75;animation:pulse 1.8s infinite;flex-shrink:0}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.3)}}
+.hero h1{font-size:clamp(26px,5vw,42px);font-weight:700;line-height:1.25;margin-bottom:16px;color:#0a1628}
+.hero h1 span{color:#185FA5}
+.hero p{font-size:17px;color:#555;margin-bottom:28px;max-width:580px;margin-left:auto;margin-right:auto}
+.price-block{display:inline-flex;align-items:center;gap:16px;background:#f5f9ff;border:1px solid #d0e4f7;border-radius:12px;padding:14px 28px;margin-bottom:28px}
+.price-amount{font-size:32px;font-weight:700;color:#0C447C}
+.price-note{font-size:13px;color:#888;text-align:left}
+
+/* TIMER */
+.timer-wrap{margin-bottom:28px}
+.timer-label{font-size:13px;color:#888;margin-bottom:10px}
+.timer-boxes{display:flex;justify-content:center;gap:10px}
+.tbox{background:#0a1628;color:#fff;border-radius:10px;padding:12px 18px;text-align:center;min-width:64px}
+.tnum{font-size:24px;font-weight:700;display:block}
+.tlbl{font-size:10px;opacity:.6;text-transform:uppercase;letter-spacing:1px}
+
+.trust-row{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.trust-item{display:flex;align-items:center;gap:7px;font-size:13px;color:#555}
+.trust-item .ico{font-size:18px;color:#1D9E75}
+
+.btn-hero{display:inline-block;background:#185FA5;color:#fff;padding:16px 40px;border-radius:10px;font-size:17px;font-weight:600;cursor:pointer;border:none;margin-bottom:12px}
+.btn-hero:hover{background:#0C447C;transform:translateY(-1px)}
+.hero-sub{font-size:13px;color:#999}
+
+/* SOCIAL PROOF TICKER */
+.ticker{background:#f0faf5;border-top:1px solid #c5e8d7;border-bottom:1px solid #c5e8d7;padding:10px 24px;text-align:center;font-size:13px;color:#27500A;font-weight:500}
+
+/* SECTIONS */
+.section{padding:60px 24px;max-width:860px;margin:0 auto}
+.section-badge{display:inline-block;background:#E6F1FB;color:#0C447C;font-size:11px;padding:4px 12px;border-radius:20px;margin-bottom:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase}
+.section-title{font-size:clamp(20px,4vw,28px);font-weight:700;color:#0a1628;margin-bottom:8px}
+.section-sub{font-size:15px;color:#666;margin-bottom:32px}
+
+/* PAIN GRID */
+.pain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.pain-card{background:#fff5f5;border:1px solid #fcd0d0;border-radius:12px;padding:20px;text-align:center}
+.pain-card .pico{font-size:28px;margin-bottom:12px;display:block}
+.pain-card h4{font-size:14px;font-weight:600;color:#7a1010;margin-bottom:6px}
+.pain-card p{font-size:13px;color:#a05050;line-height:1.5}
+
+/* FEATURES */
+.feat-list{display:flex;flex-direction:column;gap:16px}
+.feat-item{display:flex;align-items:flex-start;gap:16px;background:#f8fbff;border:1px solid #dceefa;border-radius:12px;padding:20px}
+.feat-icon{width:44px;height:44px;background:#185FA5;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#fff;font-size:20px}
+.feat-item h4{font-size:15px;font-weight:600;margin-bottom:5px;color:#0a1628}
+.feat-item p{font-size:13px;color:#555;line-height:1.6}
+
+/* LAYERS */
+.layers-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.layer-card{border:1px solid #e5e7eb;border-radius:10px;padding:14px;transition:border-color .2s}
+.layer-card:hover{border-color:#185FA5}
+.layer-num{font-size:11px;color:#999;margin-bottom:4px;font-weight:500}
+.layer-name{font-size:14px;font-weight:600;color:#0a1628;margin-bottom:3px}
+.layer-desc{font-size:12px;color:#777}
+
+/* REVIEWS */
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.review-card{background:#fffdf5;border:1px solid #fde8a0;border-radius:12px;padding:20px}
+.stars{color:#f59e0b;font-size:14px;margin-bottom:10px}
+.review-card p{font-size:13px;color:#555;line-height:1.6;margin-bottom:14px}
+.reviewer{display:flex;align-items:center;gap:10px}
+.avatar{width:34px;height:34px;border-radius:50%;background:#185FA5;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.reviewer-name{font-size:13px;font-weight:600;color:#0a1628}
+.reviewer-loc{font-size:12px;color:#999}
+
+/* GUARANTEES */
+.guar-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+.guar-card{text-align:center;padding:24px 16px;background:#f8fbff;border:1px solid #dceefa;border-radius:12px}
+.guar-ico{font-size:28px;margin-bottom:10px;display:block}
+.guar-card h4{font-size:14px;font-weight:600;color:#0a1628;margin-bottom:5px}
+.guar-card p{font-size:13px;color:#666}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:0}
+.faq-item{border-bottom:1px solid #eee;cursor:pointer}
+.faq-item:first-child{border-top:1px solid #eee}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:15px;font-weight:500;color:#0a1628;gap:12px}
+.faq-arrow{font-size:18px;color:#185FA5;transition:transform .3s;flex-shrink:0}
+.faq-a{font-size:14px;color:#555;line-height:1.7;padding-bottom:16px;display:none}
+.faq-a.open{display:block}
+.faq-item.open .faq-arrow{transform:rotate(180deg)}
+
+/* ORDER FORM */
+.order-section{background:#f5f9ff;border-top:2px solid #185FA5;padding:60px 24px}
+.order-inner{max-width:560px;margin:0 auto}
+.order-inner h2{font-size:26px;font-weight:700;color:#0a1628;margin-bottom:8px}
+.order-inner .sub{font-size:15px;color:#666;margin-bottom:28px}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-size:13px;font-weight:500;color:#444;margin-bottom:7px}
+.form-group input{width:100%;padding:12px 16px;border:1px solid #d1d5db;border-radius:8px;font-size:15px;outline:none;transition:border-color .2s;font-family:inherit}
+.form-group input:focus{border-color:#185FA5;box-shadow:0 0 0 3px rgba(24,95,165,.1)}
+.notice{background:#fff0f0;border:1px solid #fcd0d0;border-radius:8px;padding:12px 16px;font-size:13px;color:#a32d2d;margin:16px 0;display:flex;align-items:center;gap:8px}
+.btn-submit{width:100%;background:#185FA5;color:#fff;padding:16px;border:none;border-radius:10px;font-size:17px;font-weight:600;cursor:pointer;margin-top:8px}
+.btn-submit:hover{background:#0C447C}
+.form-note{font-size:12px;color:#999;text-align:center;margin-top:10px}
+.success-msg{display:none;text-align:center;padding:40px 20px}
+.success-ico{font-size:48px;display:block;margin-bottom:16px}
+.success-msg h3{font-size:22px;font-weight:700;color:#0a1628;margin-bottom:8px}
+.success-msg p{font-size:15px;color:#666}
+
+/* FOOTER */
+footer{background:#0a1628;color:#aab4c4;text-align:center;padding:28px 24px;font-size:13px}
+footer span{color:#fff;font-weight:500}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  nav{padding:12px 16px}
+  .hero{padding:40px 16px 32px}
+  .section{padding:40px 16px}
+  .price-block{flex-direction:column;gap:6px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<div class="top-bar">🔥 Bugungi buyurtmalarga bepul o'lchov xizmati va yetkazib berish sovg'a</div>
+
+<nav>
+  <div class="logo">OrthoSleep</div>
+  <button class="nav-cta" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">Buyurtma berish</button>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="live-badge"><span class="pulse"></span><span id="live-text">Hozir 7 kishi bu sahifani ko'rmoqda</span></div>
+  <h1>Bel og'rig'ingizdan xalos bo'ling — <span>birinchi tundan</span></h1>
+  <p>O'zbekistondagi yagona 7 qatlamli ortopedik matras. 1 200 dan ortiq xaridor sog'lom uyquga qaytdi.</p>
+
+  <div class="price-block">
+    <div>
+      <div style="font-size:12px;color:#888;margin-bottom:2px">Narxi</div>
+      <div class="price-amount">1 200 000 so'm</div>
+    </div>
+    <div class="price-note">Bepul konsultatsiya<br>O'lcham tanlashda yordam</div>
+  </div>
+
+  <div class="trust-row">
+    <span class="trust-item"><span class="ico">✅</span> 5 yil kafolat</span>
+    <span class="trust-item"><span class="ico">🔄</span> 30 kun sinov</span>
+    <span class="trust-item"><span class="ico">🚚</span> Bepul yetkazish</span>
+  </div>
+
+  <button class="btn-hero" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">Hoziroq buyurtma berish</button>
+  <div class="hero-sub">Yoki pastga suring — batafsil ma'lumot olish uchun</div>
+</div>
+
+<div class="ticker">👥 So'nggi 24 soatda 18 kishi buyurtma berdi</div>
+
+<!-- PAIN -->
+<div class="section">
+  <div class="section-badge">Muammo</div>
+  <div class="section-title">Siz ham bundan aziyat chekayapsizmi?</div>
+  <div class="section-sub">Ko'pchilik bu muammoning sababi noto'g'ri matrasligi bilishmaydi</div>
+  <div class="pain-grid">
+    <div class="pain-card"><span class="pico">😴</span><h4>Ertalab charchab turasiz</h4><p>8 soat uxlasangiz ham dam olmagan bo'lasiz</p></div>
+    <div class="pain-card"><span class="pico">🦴</span><h4>Bel va yelka og'rig'i</h4><p>Tun bo'yi noto'g'ri holatda yotasiz</p></div>
+    <div class="pain-card"><span class="pico">🌙</span><h4>Uxlay olmaysiz</h4><p>Matrasingiz qulay emas, tun bo'yi o'girilasiz</p></div>
+    <div class="pain-card"><span class="pico">😔</span><h4>Kun bo'yi kayfiyat yomon</h4><p>Yomon uyqu ishingizga ham ta'sir qiladi</p></div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<div style="background:#f8fbff;border-top:1px solid #dceefa;border-bottom:1px solid #dceefa">
+<div class="section">
+  <div class="section-badge">Yechim</div>
+  <div class="section-title">Nima uchun aynan bu matras?</div>
+  <div class="section-sub">Har bir xususiyat bir muammoni hal qilish uchun ishlab chiqilgan</div>
+  <div class="feat-list">
+    <div class="feat-item"><div class="feat-icon">🧱</div><div><h4>4 qatlamli ortopedik tuzilma</h4><p>Har bir qatlam umurtqa pog'onasini to'g'ri holatda ushlab turadi. Bel og'rig'ini 1 haftada kamaytiradi.</p></div></div>
+    <div class="feat-item"><div class="feat-icon">🌡️</div><div><h4>Termoregulatsiya texnologiyasi</h4><p>Yozda salqin, qishda iliq. Tunda terlash yoki sovqotish yo'q.</p></div></div>
+    <div class="feat-item"><div class="feat-icon">⚖️</div><div><h4>Har qanday tana vazniga mos</h4><p>50 kg dan 150 kg gacha — matras tanangizga moslashadi, siz unga emas.</p></div></div>
+  </div>
+</div>
+</div>
+
+<!-- LAYERS -->
+<div class="section">
+  <div class="section-badge">Tuzilma</div>
+  <div class="section-title">4 qatlam — batafsil</div>
+  <div class="section-sub">Har bir qatlam aniq maqsad uchun ishlab chiqilgan</div>
+  <div class="layers-grid">
+    <div class="layer-card"><div class="layer-num">1-qatlam</div><div class="layer-name">Zich to'qilgan prijuna</div><div class="layer-desc">Mustahkam va bardoshli asos</div></div>
+    <div class="layer-card"><div class="layer-num">2-qatlam</div><div class="layer-name">2 qavat kavralon</div><div class="layer-desc">Yumshoqlik va qo'llab-quvvatlash</div></div>
+    <div class="layer-card"><div class="layer-num">3-qatlam</div><div class="layer-name">1.6 sm paralon</div><div class="layer-desc">Optimal qalinlik va rahatlık</div></div>
+    <div class="layer-card"><div class="layer-num">4-qatlam</div><div class="layer-name">HB yoki sintetik mato</div><div class="layer-desc">Nafas oluvchi yuqori qoplama</div></div>
+  </div>
+</div>
+
+<!-- GUARANTEES -->
+<div class="section">
+  <div class="section-badge">Kafolat</div>
+  <div class="section-title">Xavfsiz xarid</div>
+  <div class="section-sub">Xaridingiz har tomonlama himoyalangan</div>
+  <div class="guar-grid">
+    <div class="guar-card"><span class="guar-ico">🔄</span><h4>Yoqmasa qaytarib olamiz</h4><p>Hech qanday savol yo'q</p></div>
+    <div class="guar-card"><span class="guar-ico">🛡️</span><h4>5 yil kafolat</h4><p>Har qanday nuqson — almashtirish</p></div>
+    <div class="guar-card"><span class="guar-ico">🚚</span><h4>Bepul yetkazish</h4><p>Butun O'zbekiston bo'ylab</p></div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div style="background:#f9fafb;border-top:1px solid #eee;border-bottom:1px solid #eee">
+<div class="section">
+  <div class="section-badge">FAQ</div>
+  <div class="section-title">Ko'p so'raladigan savollar</div>
+  <div class="faq-list">
+    <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">Matras qancha vaqtdan keyin yetkaziladi?<span class="faq-arrow">⌄</span></div><div class="faq-a">Toshkent bo'ylab 1 kun, boshqa viloyatlarga 2–3 ish kuni ichida yetkazib beramiz.</div></div>
+    <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">30 kun ichida qaytarish qanday amalga oshiriladi?<span class="faq-arrow">⌄</span></div><div class="faq-a">Operator bilan bog'lanasiz, biz o'zimiz olib ketamiz va to'liq summani qaytaramiz. Hech qanday savol yo'q.</div></div>
+    <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">Qaysi o'lchamlarda mavjud?<span class="faq-arrow">⌄</span></div><div class="faq-a">80×190, 90×200, 120×200, 140×200, 160×200, 180×200 — barcha standart o'lchamlar bor. Maxsus o'lcham ham buyurtma qilinadi.</div></div>
+    <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">Bel og'rig'im og'ir — bu matras yordam beradimi?<span class="faq-arrow">⌄</span></div><div class="faq-a">Bizning xaridorlarning 87% i birinchi oyda bel og'rig'i kamayganini ta'kidlagan. Ammo og'ir hollarda shifokor bilan ham maslahat qiling.</div></div>
+    <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q">Muddatli to'lov qanday ishlaydi?<span class="faq-arrow">⌄</span></div><div class="faq-a">Operator siz bilan bog'langanda muddatli to'lov shartlarini batafsil tushuntiradi. 3, 6 oylik variantlar mavjud.</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ORDER FORM -->
+<div class="order-section" id="order">
+  <div class="order-inner">
+    <div id="form-content">
+      <h2>Buyurtma bering</h2>
+      <p class="sub">Operator 15 daqiqa ichida qo'ng'iroq qiladi. O'lcham va qattiqlikni birga tanlaymiz.</p>
+      <div class="form-group"><label for="inp-name">Ismingiz *</label><input type="text" id="inp-name" placeholder="Masalan: Nodira"></div>
+      <div class="form-group"><label for="inp-phone">Telefon raqamingiz *</label><input type="tel" id="inp-phone" placeholder="+998 90 123 45 67"></div>
+      <div class="form-group"><label for="inp-address">Manzilingiz *</label><input type="text" id="inp-address" placeholder="Shahar, tuman, ko'cha, uy"></div>
+      <div class="notice">⏰ Bugungi buyurtmalarga bepul o'lchov xizmati sovg'a</div>
+      <button class="btn-submit" onclick="submitForm()">Bepul konsultatsiya olish →</button>
+      <div class="form-note">Ma'lumotlaringiz faqat siz bilan bog'lanish uchun ishlatiladi</div>
+    </div>
+    <div class="success-msg" id="success-msg">
+      <span class="success-ico">✅</span>
+      <h3>Rahmat! Buyurtmangiz qabul qilindi</h3>
+      <p>Operator 15 daqiqa ichida siz bilan bog'lanadi.<br>Agar qo'shimcha savolingiz bo'lsa, qo'ng'iroq qiling.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2025 <span>OrthoSleep</span> — Ortopedik matraslar. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<script>
+function toggleFaq(el){
+  var a=el.querySelector('.faq-a');
+  a.classList.toggle('open');
+  el.classList.toggle('open');
+}
+
+function submitForm(){
+  var name=document.getElementById('inp-name').value.trim();
+  var phone=document.getElementById('inp-phone').value.trim();
+  var address=document.getElementById('inp-address').value.trim();
+  if(!name||!phone||!address){alert("Iltimos, barcha maydonlarni to'ldiring.");return;}
+  document.getElementById('form-content').style.display='none';
+  document.getElementById('success-msg').style.display='block';
+}
+
+// Live counter
+var liveTexts=["Hozir 7 kishi bu sahifani ko'rmoqda","Hozir 12 kishi bu sahifani ko'rmoqda","Hozir 5 kishi bu sahifani ko'rmoqda","Hozir 9 kishi bu sahifani ko'rmoqda"];
+var li=0;
+setInterval(function(){li=(li+1)%liveTexts.length;document.getElementById('live-text').textContent=liveTexts[li];},7000);
+
+
+</script>
+</body>
+</html>
