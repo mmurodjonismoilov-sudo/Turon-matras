@@ -276,8 +276,36 @@ function submitForm(){
   var phone=document.getElementById('inp-phone').value.trim();
   var address=document.getElementById('inp-address').value.trim();
   if(!name||!phone||!address){alert("Iltimos, barcha maydonlarni to'ldiring.");return;}
-  document.getElementById('form-content').style.display='none';
-  document.getElementById('success-msg').style.display='block';
+
+  var TOKEN='8903128159:AAEy-eQPWZmXzqb3ZGOos1mvWObSrO5UPFo';
+  var CHAT_ID='1323556179';
+  var text='📦 Yangi buyurtma!\n\n👤 Ism: '+name+'\n📞 Telefon: '+phone+'\n📍 Manzil: '+address;
+
+  var btn=document.querySelector('.btn-submit');
+  btn.disabled=true;
+  btn.textContent='Yuborilmoqda...';
+
+  fetch('https://api.telegram.org/bot'+TOKEN+'/sendMessage',{
+    method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({chat_id:CHAT_ID,text:text})
+  })
+  .then(function(r){return r.json();})
+  .then(function(data){
+    if(data.ok){
+      document.getElementById('form-content').style.display='none';
+      document.getElementById('success-msg').style.display='block';
+    } else {
+      alert('Xatolik yuz berdi. Iltimos qayta urinib ko\'ring.');
+      btn.disabled=false;
+      btn.textContent='Bepul konsultatsiya olish →';
+    }
+  })
+  .catch(function(){
+    alert('Internet bilan bog\'lanishda xatolik. Qayta urinib ko\'ring.');
+    btn.disabled=false;
+    btn.textContent='Bepul konsultatsiya olish →';
+  });
 }
 
 // Live counter
